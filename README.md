@@ -6,16 +6,7 @@ Business analyst in lending risk, based in Bangalore.
 
 ### What I'm building
 
-**[ab-test-collections-early-bounce](https://github.com/mithunk98/ab-test-collections-early-bounce)** — Experiment design for a collections intervention that had already
-shipped to 100% of accounts with no control group. Power analysis, stratified
-randomisation, dealer-level contamination diagnostics, and a pre-registered analysis
-pipeline with a fixed decision rule.
 
-The finding that made it workable: on a binary cure flag, detecting the effect the
-business case rested on would have taken 23 months — long enough that portfolio drift
-would overtake the test. Measured as a continuous recovery ratio, the same power
-arrives in 2.8 months. The repo renders that argument as a figure and fails its own
-build if the numbers and the write-up ever disagree.
 
 `python` · `statsmodels` · `scipy`
 
