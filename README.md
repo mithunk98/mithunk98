@@ -1,4 +1,7 @@
 ## Mithun Kumar
+
+Business analyst in lending risk, based in Bangalore.
+
 ---
 
 ### What I'm building
@@ -27,6 +30,12 @@ Claude Code is thinking. Opens a game of snake in a tmux pane when you send a pr
 and tells you in the header when the agent is done. No dependencies, 45 tests.
 
 `python` · `curses` · `tmux`
+
+**[smriti](https://github.com/mithunk98/smriti)** — Long-term memory for Claude, shared
+across devices. A small MCP server on Postgres that remembers facts, tracks tasks and
+sends a morning brief on Telegram.
+
+`python` · `mcp` · `postgres` · `telegram`
 
 ---
 
